@@ -1,0 +1,4 @@
+*.knime/
+.metadata/
+*.swp
+.DS_Store

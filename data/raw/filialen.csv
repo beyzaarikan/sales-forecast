@@ -1,0 +1,407 @@
+Store,StoreType,Assortment,CompetitionDistance,CompetitionOpenSinceMonth,CompetitionOpenSinceYear,Promo2,Promo2SinceWeek,Promo2SinceYear,PromoInterval
+1,type_c,Type_A,1270.0,9.0,2008.0,0.0,,,
+2,StoreType_A,Typ A,570.0,11.0,2007.0,1.0,13.0,2010.0,"January, Apr, JUL, October"
+ 7,a,EXTENDED,24000.0,4.0,2013.0,0.0,,,None
+12  ,A,type_c,1070.0,,,  1.0  ,   13.0   ,2010.0,"January, April, Juli, oct"
+15,type_d,Extended assortment,4110.0,3.0,2010.0,1.0,14.0,2011.0,"01, apr, JUL, Oct"
+17,typ a,Typ A,50.0,12.0,2005.0,1.0,26.0   ,2010.0,"Jan, Apr., July, October"
+18,Typ D,EXTENDED,,6.0,   2010.0,1.0,14.0,2012.0,"January, Apr, jul, Oct"
+23,Typ D,Typ A,,8.0,   2005.0   ,0.0,,,no interval
+26,type_d,Type_A,2300.0,,,0.0,,,None
+29,Type_D,Type_C,2170.0,,,   0.0   ,,,kein PromoInterval
+36,Typ A,assortment_c,540.0,6.0 ,2003.0,  1.0,  40.0  ,2014.0,"Jan., Apr., Jul., October"
+46,Typ C,type_a,1200.0,9.0,2005.0,1.0,14.0   ,2011.0,"JAN, apr, 07, oct"
+47,Type_A,Typ C,   270.0,4.0,2013.0,1.0,14.0,2013.0 ,"January, apr, JUL, Oct"
+49,type_d,EXTENDED,18010.0,9.0,2007.0,0.0,,,kein PromoInterval
+  50  ,store type d,assortment_a,6260.0,11.0,  2009.0  ,0.0,,,None
+51 ,typ a,Extended assortment,10570.0,7.0,2013.0,1.0,9.0,2011.0,"jan, APR, Juli, Oct"
+57 ,D,EXTENDED,420.0,6.0,2014.0,  0.0  ,,,nan
+58,a,c,7340.0,5.0,2008.0,1.0,27.0,2012.0,"Jan, Apr., Juli, October"
+59,Type_A,Typ C,2840.0  ,6.0,2007.0,1.0,14.0,2011.0,"Jan, Apr, 07, OCT"
+60,Typ D,Type_C,5540.0,10.0,2009.0 ,0.0,,,nan
+62,Type_A,basic,2050.0,,,0.0,,,
+73,store type a,Extended,1650.0,9.0, 2008.0 ,0.0  ,,,None
+76,d,Extended,19960.0,3.0,2006.0,0.0,,,None
+77,type_d,C, 1090.0 ,8.0,  2009.0,1.0 ,10.0,2014.0,"Jan, Apr., Juli, OCT"
+78,Type_A,Basic assortment,3510.0,11.0, 2006.0 ,1.0,5.0,2013.0,"Feb, 05, AUG, nov"
+79,StoreType_A,Type_A,3320.0,,,0.0,,,no interval
+80,D,Typ A,7910.0,,,   0.0,,,nan
+85,b,assortment_a,,10.0,2011.0,0.0,,,kein PromoInterval
+87,store type a,Typ A,560.0,12.0,2010.0,0.0,,,
+88,a,Basic,10690.0,10.0,2005.0 ,0.0,,,none
+97,typ d,extended,   8980.0,,,0.0,,,kein PromoInterval
+98,typ d,assortment_c,15140.0,12.0,2006.0,1.0,  1.0,2012.0,"JAN, apr, Jul., oct"
+102,Typ A,Basic assortment,, 12.0 ,2007.0,1.0,10.0,2014.0,"März, Jun., Sept, Dezember"
+103,Type_D,type_c,5210.0,5.0,2015.0,0.0,,,nan
+104,Type_A,basic,390.0,6.0,2009.0,0.0,,,none
+107,store type a,type_a,1930.0,9.0,2009.0,0.0,,,none
+109,A,Typ C,3300.0,11.0,2010.0,0.0,,,nan
+110,type_a,EXTENDED,46590.0,4.0,2013.0,0.0,,,no interval
+ 111 ,d,Type_C,7890.0,,, 1.0 ,37.0,2009.0,"Jan., Apr, Jul., Oktober"
+113,d,Type_C,20930.0,11.0,1999.0,0.0,,,nan
+117,Type_A,BASIC,3450.0,9.0,2011.0,0.0,,,none
+119,A,type_c,2100.0,2.0,   2010.0,0.0,,,kein PromoInterval
+126,Type_D,type_a,3370.0,10.0,2014.0,1.0,18.0,2011.0,"Feb, 05, AUG, nov"
+128,D,Extended,2000.0,,,1.0,   1.0,2013.0,"Januar, APR, Jul, 10"
+129,Type_A,A,2460.0,,,1.0,14.0,2011.0,"Jan, APR, 07, OCT"
+138,type_a,Extended,25360.0,10.0,2014.0,,,,kein PromoInterval
+142,type_a,assortment_a,1090.0,7.0,2002.0,0.0,,,kein PromoInterval
+143,StoreType_D,type_a,2930.0  ,12.0,   2002.0   , 0.0 ,,,no interval
+144   ,Type_A,Extended assortment,16570.0,,,  0.0  ,,,no interval
+   145   ,Typ A,Type_A,280.0,,,1.0,45.0,2009.0,"February, MAY, 08, NOV"
+147,type_d,Typ C,  8540.0  ,,,0.0,,,
+151,store type d,C,4360.0,10.0,2005.0,0.0,,,none
+157,type_a,Typ C,2950.0,10.0,2004.0,0.0,,,nan
+162,D,Extended assortment,5340.0,3.0,2012.0,1.0,13.0,2010.0,"Jan, Apr, JUL, Oktober"
+ 163,Type_A,basic,1480.0,4.0,2009.0,0.0,,,none
+166,Typ A,C,100.0,4.0,2014.0  ,1.0,31.0   ,2013.0,"Jän, apr, 07, Oct"
+170,typ a,a,1070.0   ,5.0,2015.0,1.0,14.0, 2011.0 ,"January, April, Jul, 10"
+176,Type_A,BASIC,3770.0,,,0.0,,,None
+178,Typ D,Type_A,1710.0,,,0.0,,,none
+183,typ a,assortment_a,9670.0,,,0.0,,,
+186,Typ A,Typ A,290.0,10.0,  2011.0  ,1.0,40.0,2014.0,"Jan., APR, Juli, OCT"
+187 ,a,type_c,19360.0,,,0.0,,,none
+189,Type_D,Basic assortment,5760.0,7.0,2014.0,0.0,,,nan
+190,store type a,basic,1470.0,12.0, 2006.0 ,1.0,40.0,2014.0,"Januar, APR, Jul., Oct"
+191,a,Basic,1100.0,8.0   ,2013.0,1.0,40.0,2014.0,"Jan., APR, jul, oct"
+196,Typ C,Basic,3850.0,11.0,2005.0,1.0,   14.0   ,2011.0,"Jan, APR, JUL, Oktober"
+198,Typ A,Basic assortment,290.0,9.0,2002.0,1.0,13.0,2010.0,"Jän, apr, Juli, OCT"
+   200,A,type_a,1650.0,10.0,2000.0,0.0,,,nan
+201,typ d,Basic assortment,20260.0,,,1.0,18.0,2014.0  ,"Mar., jun, Sept, December"
+203,C,extended,490.0,11.0,   2002.0,0.0,,,nan
+207,typ a,a,   6870.0,,,0.0,,,kein PromoInterval
+210,typ d,basic,970.0,11.0,1999.0,  1.0  ,5.0  ,2013.0,"FEB, 05, Aug, NOV"
+218,Type_A,extended,640.0,,,1.0,9.0,2011.0,"March, Jun., Sept, Dec"
+223,Type_D,type_c,2920.0,10.0,1995.0,1.0,27.0,2011.0,"jan, apr, Juli, October"
+226,Type_A,Type_A,450.0,,,0.0,,,no interval
+229,D,EXTENDED,17410.0,4.0,2007.0,   1.0   ,14.0,2011.0,"jan, April, July, OCT"
+236,type_a,Type_A,1000.0,11.0,2007.0,0.0,,,no interval
+237,typ a,Basic assortment,1420.0,11.0, 2007.0,0.0,,,
+  238  ,typ a,basic,320.0,,,1.0,45.0,2009.0,"February, May, August, November"
+239,store type d,Typ C,610.0,,,0.0,,,None
+240,Type_A,BASIC,1110.0,5.0,2009.0,0.0,,,no interval
+243,type_a,type_a,310.0,,,1.0,5.0,2013.0,"February, Mai, aug, NOV"
+246,StoreType_C,BASIC,4660.0   ,4.0  ,2013.0,0.0,,,
+248,A,Extended,340.0,9.0,2012.0,1.0,40.0,2012.0,"January, Apr., Juli, 10"
+251,type_a,type_c,340.0,,,   0.0   ,,,
+   252,d,Extended assortment,22330.0,,,1.0,5.0,2010.0,"Februar, May., August, 11"
+254  ,Typ D,A,330.0   ,3.0,2008.0,1.0,1.0,2012.0,"03, June, Sept, Dezember"
+257,A,Basic assortment,420.0,12.0,2012.0,0.0,,,no interval
+260,Typ A,basic,540.0,10.0,2011.0,0.0,,,None
+   264   ,a,type_a, 180.0 ,3.0,   2014.0,   0.0   ,,,None
+265,typ a,a,   4580.0   ,,,1.0,   14.0,2015.0,"Januar, April, JUL, Oct."
+268,A,basic,4520.0,2.0,2014.0,0.0,,,nan
+271,A,Basic,420.0,,,1.0,14.0,2011.0,"01, 04, Jul, 10"
+283,Typ A,basic,2260.0,,,1.0,40.0,2014.0,"JAN, 04, Jul., 10"
+284,type_d,Basic assortment,1290.0,,,1.0,40.0,2014.0,"Jän, 04, jul, Oct."
+289,StoreType_D,BASIC,6540.0,12.0,2007.0,0.0,,,None
+291,D,a,,,,0.0,,,None
+296,Type_A,A,9580.0,5.0,2007.0 ,   1.0   ,45.0,2014.0,"FEB, may, August, November"
+297 ,StoreType_A,a,2300.0,9.0,2010.0,0.0,,,
+   299,D,type_c,38630.0,9.0,2012.0 ,0.0,,,no interval
+301,a,EXTENDED,4510.0,3.0,  2015.0  ,0.0,,,None
+302,Typ D,c,2190.0 ,  12.0  ,2007.0,1.0,9.0,2011.0,"Mar., Jun., Sept, Dezember"
+303,store type a,Basic,15430.0,11.0,  2012.0,1.0,18.0  ,2011.0,"February, MAY, aug, nov"
+ 306 ,StoreType_A,type_a,5100.0,4.0,2007.0,1.0,40.0,2014.0,"jan, Apr., jul, Oktober"
+308,typ a,BASIC,1070.0,12.0,2006.0,1.0,13.0,2010.0,"January, Apr., July, October"
+310   ,type_a,type_c,2290.0,,,1.0,10.0,2014.0,"März, jun, Sept, 12"
+312,store type d,basic,11300.0,3.0,2012.0,0.0,,,
+317,StoreType_D,BASIC,3140.0,7.0,2013.0,1.0   ,14.0,2011.0,"jan, April, Juli, Oktober"
+330,store type a,assortment_c,370.0,,,1.0,22.0,2012.0,"Mar., Juni, Sept, 12"
+333,Typ A,C,1991100.0,2.0   ,2010.0,0.0,,,None
+335,type_b,a,90.0,,,1.0,31.0,2013.0,"jan, APR, Juli, oct"
+336,typ a,Basic,190.0   ,7.0,2014.0,0.0,,,None
+340,A,c,8080.0,,,  0.0  ,,,None
+342,type_d,Extended assortment,15770.0,,, 1.0 ,40.0,2014.0,"jan, April, 07, oct"
+344,store type a,assortment_c,300.0,4.0,2011.0,1.0,14.0,2011.0,"January, apr, Jul, oct"
+346,StoreType_A,C,8090.0,,,0.0,,,
+347,Type_D,C,9360.0   ,7.0,2013.0,  1.0  ,22.0,2012.0,"MAR, June, Sept, Dec."
+353,B,type_b,900.0,,,1.0,14.0,2013.0,"February, May, aug, Nov"
+360,a,basic, 2040.0,  6.0  ,2007.0,0.0,,,nan
+366,typ d,assortment_c,6470.0,12.0,2004.0,,,,kein PromoInterval
+370,store type d,basic,8250.0,10.0,2000.0,1.0,31.0,   2009.0   ,"Januar, April, Jul, Oktober"
+372,Typ D,extended,4880.0, 8.0 ,2010.0,1.0,18.0,2014.0,"jan, apr, 07, oct"
+373,d,Extended assortment,11120.0,,,1.0,22.0,2012.0   ,"Januar, Apr., jul, oct"
+375   ,store type a,EXTENDED,15710.0,2.0,2013.0,1.0,37.0 ,2009.0,"January, 04, Jul, 10"
+377,Type_A,Type_C,   100.0   ,6.0,2010.0,1.0,18.0,2010.0,"Feb., MAY, AUG, Nov"
+378,a,Extended assortment,2140.0,8.0,2012.0,0.0,,,nan
+379,typ d,Basic assortment,6630.0,,,0.0,,,nan
+381,a,Basic,1800.0,  11.0,2006.0,1.0,5.0,2013.0,"feb, may, Aug, Nov"
+382,Type_C,Typ C,  26130.0,11.0,2002.0,0.0,,,None
+386  ,Type_D,type_c,1460.0,  4.0,2014.0,1.0,31.0,2013.0,"January, April, Juli, Oct."
+390,StoreType_A,extended,1600.0,4.0,2009.0,  0.0  ,,,none
+391,typ a,basic,460.0,11.0,   2014.0   ,1.0,31.0,2013.0,"feb, 05, Aug, NOV"
+393,StoreType_D,EXTENDED,4820.0,3.0,2008.0,   0.0   ,,,None
+395,Type_A,Basic,3620.0,2.0,2013.0 ,0.0,,,None
+396,a,assortment_c,23130.0  ,,,0.0   ,,,nan
+397,typ a,c,130.0,,, 1.0 ,27.0,2013.0,"FEB, May, August, NOV"
+398,typ c,assortment_c,1540.0,,,1.0,1.0,2012.0,"01, Apr, jul, OCT"
+  400  ,Typ A,Typ A,70.0, 11.0,2004.0,1.0,14.0,2011.0,"January, April, July, Oct."
+402,c,Extended,5830.0,9.0,2011.0,1.0,13.0 ,2010.0,"jan, April, JUL, Oktober"
+411,D,Typ C,8460.0,,,0.0,,,
+413,Typ A,Extended,760.0,9.0,   2014.0   ,0.0,,,no interval
+415,Type_D,assortment_c, 6910.0 ,4.0,2005.0,0.0,,,none
+416,Type_A,C,4650.0,6.0,2014.0,  0.0,,,
+425   ,type_d,C,1460.0,,,0.0,,,no interval
+429,type_d,Extended assortment,16350.0,7.0,2005.0,1.0,31.0,   2013.0,"Jan, APR, July, Oct."
+430,typ d,extended,12870.0  ,10.0,   2008.0,  0.0,,,none
+ 431,store type d,c,4520.0,,,0.0,,,kein PromoInterval
+435,store type a,Basic assortment,910.0,,,0.0,,,kein PromoInterval
+ 437,type_c,type_c,430.0,,,1.0  ,50.0,2010.0,"JAN, apr, July, oct"
+440,type_d,type_a,3900.0,  4.0  ,2005.0,1.0,45.0,2009.0,"feb, May, Aug., nov"
+   443,d,assortment_a,, 12.0 ,2005.0,0.0,,,no interval
+447,type_a,Type_C,1510.0,9.0,2013.0,0.0  ,,,none
+448,Type_A,C,3970.0,9.0,  2009.0  ,0.0,,,None
+450,C,Typ A,5780.0,11.0,1994.0,1.0   ,10.0,2014.0,"03, Jun., Sept, 12"
+456,store type a,Extended,140.0,,,0.0,,,kein PromoInterval
+457,StoreType_D,Type_C,13140.0,,,1.0,31.0,2013.0,"Jan., April, jul, October"
+463 ,type_a,type_a,4160.0,,,0.0,,,no interval
+464,C,A,520.0, 3.0 ,2009.0,0.0,,,kein PromoInterval
+466,store type a,assortment_c,3110.0,3.0   ,2003.0,0.0,,,none
+468,type_c,assortment_c,5260.0,9.0, 2012.0 , 0.0 ,,,None
+470   ,A,Type_C,50.0,,,   0.0   ,,,
+  472,StoreType_C,C,5030.0  ,8.0,2011.0,0.0,,,kein PromoInterval
+476,type_d,Typ A,8300.0,9.0,2006.0,0.0  ,,,no interval
+480,Type_A,Typ A,300.0,11.0,2012.0,0.0,,,none
+488,A,C,2890.0,4.0,2014.0,0.0,,,no interval
+491,Type_D,type_c,4680.0,,,1.0,22.0,2012.0,"Mar, Juni, Sept, Dec"
+492,typ a,Basic assortment,1740.0,3.0,2008.0,1.0,40.0,2012.0,"Jän, Apr, 07, Oct."
+494,Typ B,a,1260.0,6.0,2011.0,0.0,,,kein PromoInterval
+495,store type d,Typ A,5470.0,,,1.0,37.0,2009.0,"Jan, Apr., JUL, 10"
+496,Type_D,Extended,2780.0,6.0,2015.0,0.0,,,
+497 ,store type a,type_c,1610.0,,,0.0,,,
+509,StoreType_A,A,4740.0,7.0,2008.0,1.0,37.0,2009.0,"JAN, 04, Jul., Oktober"
+515,StoreType_D,C,11260.0,,,1.0,9.0,   2011.0   ,"Feb., May, aug, November"
+522,typ d,Extended,7160.0,11.0,2012.0,  1.0,9.0,2011.0,"01, APR, Jul, Oct."
+526,store type a,Type_A,120.0,,,1.0,48.0,2011.0,"Mar., Jun., Sept, Dezember"
+527,d,assortment_c,5830.0,4.0,2008.0,0.0,,,nan
+528,a,Type_C, 20620.0 ,,,   1.0   ,37.0,2009.0   ,"Januar, April, 07, October"
+532,a,c,1070.0,8.0,2010.0,0.0,,,nan
+533,store type a,Typ C,5950.0,,,0.0,,,kein PromoInterval
+   535,store type a,Typ A,3570.0,4.0,2007.0,0.0,,,none
+536,StoreType_A,type_c,4700.0,9.0,2002.0,1.0,31.0,2013.0,"Feb, may, August, Nov"
+537,A,Typ A,600.0,5.0,2002.0,1.0,1.0,   2012.0,"Jän, April, Jul, OCT"
+540,store type d,EXTENDED,   810.0,,,1.0,48.0,2012.0,"jan, April, jul, oct"
+541,typ a,C,650.0,7.0,1990.0,0.0,,,None
+545,typ a,assortment_c,5020.0,5.0,   2006.0   ,1.0,18.0,2014.0,"feb, MAY, AUG, November"
+   546,store type a,assortment_a,580.0,1.0,2005.0,0.0,,,no interval
+553,StoreType_C,Typ A,   3040.0   ,9.0,2002.0,1.0,13.0,2010.0,"Januar, APR, Jul., Oktober"
+554,store type c,EXTENDED,1200.0,,,0.0,,,none
+561,D,Typ A,14300.0   ,,,0.0,,,none
+567,C,Basic,1010.0,9.0,2012.0,1.0,18.0,2011.0,"FEB, MAY, August, Nov."
+568,Type_D,Extended,4270.0,,,1.0,1.0,2013.0,"01, April, Jul., Oct."
+570,A,type_a,180.0,11.0,2006.0,0.0,,,nan
+572,type_d,Extended,9230.0   ,4.0,2004.0,  1.0,37.0, 2009.0,"January, April, JUL, OCT"
+577,Type_A,Extended assortment,2270.0,,,1.0,35.0,2012.0   ,"Mar., Jun., Sept, December"
+581,A,A,7250.0, 12.0,2013.0,0.0,,,none
+582,type_a,Basic,120.0,,, 0.0,,,kein PromoInterval
+595,store type c,c,1130.0,6.0,2015.0,0.0,,,no interval
+596,Type_C,Basic assortment,290.0,9.0,2006.0, 0.0,,,no interval
+599,store type d,C,580.0,11.0,2014.0,   0.0,,,none
+604,d,assortment_a,   10950.0   ,3.0,   2014.0   ,0.0,,,none
+606,A,basic,2260.0,11.0,2007.0,0.0,,,no interval
+608,a,extended,18370.0   ,2.0,2013.0,   1.0   ,14.0,2011.0,"Jan, apr, JUL, Oktober"
+615,D,BASIC,730.0,8.0,2007.0,0.0,,,none
+618  ,Typ D,c,9910.0,,,0.0,,,none
+620,typ d,EXTENDED,   5440.0   ,,,1.0,40.0,2014.0,"Jän, Apr, Juli, oct"
+   622,typ a,Extended assortment,,,,0.0,,,no interval
+   624,typ a,Type_C,6920.0,  9.0,2011.0,0.0 ,,,none
+626,Typ C,EXTENDED,10740.0,11.0,2013.0  ,0.0,,,
+628,StoreType_A,C, 2180.0 ,,,0.0,,,nan
+  635  ,store type a,Basic,27530.0,4.0,2014.0,  0.0,,,None
+   639,StoreType_A,A,7780.0,11.0 ,2006.0,0.0,,,kein PromoInterval
+643,typ a,Basic,230.0,6.0,2010.0,1.0,18.0,2010.0,"02, 05, aug, November"
+646,typ a,a,620.0,9.0,2014.0   ,0.0,,,none
+650  ,A,Basic,1420.0,10.0,2012.0,1.0,40.0,2014.0,"Jan, APR, July, 10"
+652,a,type_a,20390.0,,,0.0,,,
+656,Typ D,assortment_a,410.0,4.0,2009.0,1.0,13.0,2010.0,"Januar, APR, Juli, Oct"
+658,Typ D,Type_C,520.0,,,1.0,37.0,2009.0,"Januar, Apr, JUL, oct"
+663,Type_A,c,7860.0,5.0,2005.0,0.0,,,none
+664,D,extended,  1680.0,10.0,2005.0,0.0,,,kein PromoInterval
+667,StoreType_D,C,,9.0,2012.0,0.0,,,None
+672,Typ C,Typ A,240.0,  9.0,2002.0,  0.0,,,none
+673,d,Typ C,15170.0,,,   1.0   ,5.0,2013.0,"Februar, may, August, November"
+678,StoreType_C,BASIC,3250.0,,,1.0,40.0,2011.0,"Januar, APR, Juli, oct"
+681,Typ A,c,620.0,,,1.0,1.0,2014.0,"03, Jun., Sept, December"
+684,Typ D,extended,680.0,,,1.0,22.0,2012.0,"January, 04, 07, Oktober"
+686,store type a,Basic assortment,20050.0,4.0,2002.0,,,,kein PromoInterval
+689,type_d,basic,15040.0,10.0,2004.0 ,0.0,,,
+692,typ a,A,40.0,   8.0,2001.0,   0.0   ,,,
+695,A,A, 550.0,7.0,2011.0,1.0,1.0,2012.0,"Jan, apr, jul, Oktober"
+696,StoreType_A,assortment_c,430.0,,,0.0,,,nan
+697,D,Type_A,3780.0,,,1.0,  40.0,2011.0,"jan, Apr, Juli, oct"
+701,Type_D,a,1450.0,3.0,2012.0,1.0,14.0,2011.0,"Jan., Apr, July, October"
+702,Typ A,BASIC,8550.0,9.0,  2001.0,  1.0,45.0,2009.0,"February, 05, Aug, Nov"
+704,D,extended,1910.0,4.0,2009.0,  0.0  ,,,nan
+710,type_d,assortment_a,1500.0,9.0,2008.0,1.0,14.0,2011.0,"Januar, Apr., Jul., Oct."
+712,typ a,Basic,4870.0,9.0,2007.0,1.0,   45.0,2009.0,"Jan, April, July, Oct."
+713,Type_A,type_c,220.0,,,1.0,10.0,2014.0,"Jän, Apr., Jul., oct"
+715,Type_A,Typ A,14810.0,6.0,2014.0,0.0,,,none
+723,Type_D,Extended assortment,5650.0,9.0,2008.0,1.0   ,5.0,2013.0,"February, may, AUG, November"
+725,type_d,assortment_c,17540.0,6.0,  2012.0,0.0   ,,,kein PromoInterval
+726,store type a,c,40540.0,  2.0  ,2002.0,0.0,,,none
+727,StoreType_A,Typ A,   773807.0,  3.0  ,2007.0,0.0,,,none
+   728   ,Typ D,Basic,13990.0,,,1.0,14.0,2011.0,"Jan., APR, JUL, OCT"
+729,c,type_c,,6.0,2011.0,0.0,,,kein PromoInterval
+730,c,basic,1190.0,9.0,2013.0,0.0,,,
+734,Typ A,Basic,220.0,,,1.0,36.0,2013.0,"mar, Jun., Sept, Dec"
+735,typ d,type_c,1920.0,4.0,  2005.0  ,0.0,,,no interval
+737,a,BASIC,100.0,5.0,2007.0,1.0,31.0,2013.0,"Jan, apr, Juli, Oct."
+741,Type_D,C,   11900.0,,,  0.0,,,
+745,type_a,BASIC,17650.0,11.0,2013.0,1.0,37.0,2009.0,"Jan, Apr, Juli, Oct."
+748,type_d,A,2380.0,3.0, 2010.0 ,1.0,14.0,2011.0,"JAN, APR, JUL, October"
+751,Typ A,type_a,650.0,10.0,2006.0,0.0,,,None
+755,Type_D,extended,13130.0, 12.0 ,2003.0 ,0.0,,,nan
+757,a,c,3450.0,,, 0.0 ,,,none
+762,store type d,c,1280.0,,,1.0,10.0,2013.0,"Mar., June, Sept, Dezember"
+763,d,Extended,32240.0,3.0,2010.0, 0.0 ,,,None
+765,Typ A,Type_C,25430.0   ,5.0,1999.0,1.0,37.0,2009.0,"01, April, Juli, 10"
+769,B,EXTRA,840.0   ,,,1.0,  48.0  ,2012.0,"Jan, 04, July, October"
+771,typ a,type_a,20640.0,9.0,2007.0,0.0   ,,,no interval
+777,d,C,8250.0,10.0,2004.0,   1.0, 10.0,2013.0,"03, jun, Sept, Dec."
+780,Type_A,Typ A,18160.0,,,0.0,,,nan
+785,D,assortment_c,970.0,7.0,2005.0,1.0  ,31.0,2013.0,"February, May, August, nov"
+787  ,StoreType_C,Type_C,3210.0,6.0,2009.0,0.0,,,none
+789,Typ A,type_c,9770.0,7.0,2003.0,0.0,,,
+791,a,Basic assortment,,4.0   ,2007.0,0.0,,,no interval
+792,d,Basic,17280.0,10.0  ,2009.0, 1.0,18.0,2011.0,"02, May, August, Nov"
+793,d,a,2710.0,  7.0,2006.0,0.0,,,no interval
+795,d,Type_A,510.0,,,1.0,35.0,2010.0,"mar, June, Sept, Dec."
+796,store type a,Type_C,7180.0,11.0,2012.0,0.0,,,nan
+797,typ a,a,2090.0,   10.0   ,  2012.0  ,1.0,40.0,2014.0,"jan, Apr, Jul., October"
+798,StoreType_A,Typ A,,4.0,2001.0,0.0,,,nan
+802,A,assortment_c,910.0 ,,, 1.0 ,22.0,2011.0,"Feb., May., Aug., NOV"
+803,type_d,basic,,,,1.0,10.0,2014.0,"Mar., Jun., Sept, Dec."
+804,store type c,extended,2100.0,,,1.0,1.0,2013.0,"Jan., Apr, 07, Oct"
+806,d,type_a,260.0,,,1.0,  44.0,2010.0,"feb, 05, AUG, Nov."
+807,Typ A,BASIC,3870.0,4.0,2008.0,0.0,,,no interval
+808,store type a,basic,18620.0,,,1.0,31.0,2009.0,"Feb, Mai, aug, November"
+809,StoreType_A,Type_A,12770.0,10.0,2000.0,0.0,,,no interval
+811,a,a,410.0, 9.0,2012.0,0.0,,,
+815,store type a,basic,   590.0   ,1.0,1900.0,1.0,40.0,2014.0,"01, apr, Juli, OCT"
+821,A,Typ A,1700.0,9.0,2009.0,0.0,,,no interval
+824,Typ A,A,,,,0.0,,,None
+825,typ a,Typ A,380.0,5.0,2011.0,1.0,40.0,2014.0,"jan, Apr, Jul, October"
+827,Typ A,EXTENDED,250.0,1.0,2005.0,0.0,,,
+831,store type a,Type_A,800.0,6.0,2007.0,0.0,,,none
+   835   ,Typ A,Typ A,2890.0,12.0,2007.0  ,1.0,10.0,2014.0,"mar, Jun, Sept, 12"
+836,a,BASIC,2720.0,   9.0,2012.0,0.0,,,None
+837,A,Extended,14600.0,4.0,2015.0,0.0,,,None
+838,d,Type_C,6890.0,,,1.0,48.0,2011.0,"March, JUN, Sept, Dec."
+840,a,type_a,1070.0,9.0,2009.0,0.0,,,None
+841,Typ A,a,27650.0,8.0,2004.0,   0.0,,,
+843,StoreType_C,Type_A,60.0,4.0, 2006.0,0.0,,,nan
+844,Typ A,Basic assortment,2030.0,9.0,2012.0,1.0,18.0,2011.0,"February, MAY, AUG, NOV"
+850,typ d,a,1120.0,5.0,2007.0,1.0,31.0,2013.0,"jan, Apr., 07, Oktober"
+859,C,basic,21770.0,7.0,2015.0,0.0,,,none
+861,c,Typ C,740.0,,,1.0, 14.0 ,2013.0,"March, June, Sept, DEC"
+864,Type_A,Basic assortment,1020.0,10.0,2012.0,1.0  ,45.0,2009.0,"feb, May, Aug, Nov."
+865,StoreType_D,EXTENDED,2640.0,,,0.0   ,,,none
+867 ,Type_D,Typ C,21810.0,9.0,2012.0,0.0,,,none
+868,typ d,Type_C,1360.0,8.0,2005.0,1.0,10.0,2014.0,"Januar, Apr., July, Oct"
+   869,store type c,A,230.0,10.0,2001.0,1.0,14.0,2011.0,"01, Apr., Jul, Oct."
+871,Typ D,Extended,10620.0,,,0.0,,,nan
+874,Type_A,Basic,3210.0,,,0.0,,,nan
+ 876 ,A,Typ A,21790.0,4.0,   2005.0   ,1.0,18.0,2015.0,"Februar, Mai, August, November"
+877,StoreType_A,Extended,29190.0,,,0.0,,,kein PromoInterval
+879,type_d,assortment_a,,,,1.0,  5.0,2013.0,"feb, MAY, aug, November"
+882,typ a,Typ A,30.0,4.0,2013.0,0.0,,,no interval
+885,Typ A,Typ A,480.0,12.0,2005.0,0.0,,,no interval
+891  ,typ a,EXTENDED,,,,1.0,31.0,2013.0,"Feb., May, August, NOV"
+892,Typ A,Basic,   19370.0,4.0,2002.0,0.0,,,no interval
+896,A,EXTENDED,170.0,9.0,2012.0,0.0  ,,,
+  898,StoreType_A,A,18540.0,,,0.0,,,none
+899,D,assortment_a,2590.0,,,1.0,13.0,2010.0,"01, April, Jul, oct"
+901,type_a,Extended,3170.0,4.0,2014.0,0.0,,,no interval
+910,StoreType_D,Extended, 12480.0,,,1.0,1.0,2013.0,"01, April, Jul., 10"
+911,Type_A,assortment_c,16490.0,,,0.0,,,nan
+913,Type_A,A,280.0,,,  0.0,,,nan
+ 915 ,D,Extended assortment,650.0,3.0,2013.0,1.0,40.0,2014.0,"JAN, apr, Jul, Oct."
+917,typ a,Typ A,7240.0,2.0,2010.0,0.0,,,none
+ 919,type_a,Basic assortment,   2620.0,,,1.0,45.0,2009.0,"FEB, May., August, Nov"
+922,type_d,A,2110.0,3.0,2006.0,0.0,,,kein PromoInterval
+923,Type_A,assortment_a, 280.0,   9.0,2008.0 ,0.0,,,None
+926,D,C,5150.0,3.0,2011.0,1.0, 13.0 ,2010.0,"Jän, April, Jul, Oct"
+928,d,extended,1090.0,,,1.0,31.0,2013.0,"feb, May, August, Nov"
+929,typ a,extended,  4820.0  ,9.0,2013.0  ,0.0  ,,,kein PromoInterval
+931,typ a,Extended assortment,1480.0,9.0,2011.0,1.0,1.0,2012.0,"jan, 04, 07, OCT"
+933,Typ A,Typ C,6270.0,2.0,2005.0,0.0,,,no interval
+936,typ a,type_a,580.0,2.0,2008.0,0.0,,,none
+939,type_d,Typ A,1340.0,,,0.0,,,none
+941,store type a,type_a,  1200.0,12.0,2011.0,1.0,31.0,2013.0,"Jän, Apr, July, OCT"
+942,type_d,Type_C,6860.0,,,1.0,18.0,2011.0,"Jan., 04, 07, Oct."
+944,C,basic,1670.0,7.0,2015.0,0.0,,,kein PromoInterval
+  948,typ b,Extra,1430.0,,,0.0,,,nan
+949,type_a,Typ A,870.0,3.0,2006.0,0.0,,,no interval
+952,typ d,type_c,6300.0,  10.0  ,2013.0,0.0,,,nan
+957,D,c,1420.0,11.0,2012.0,0.0,,,no interval
+958,StoreType_A,type_a,440.0,11.0,  2013.0  ,0.0,,,nan
+   961   ,Typ D,assortment_c,9430.0,,,0.0,,,no interval
+962,typ c,Basic assortment,260.0,,,0.0,,,None
+   964   ,store type a,Basic,270.0,,,1.0,5.0,2013.0,"Feb., may, August, November"
+966,type_a,A,760.0   ,2.0,2008.0,0.0,,,nan
+ 971 ,c,Basic,1140.0,5.0  ,2011.0,1.0,14.0,2012.0,"March, Jun., Sept, December"
+977,store type a,Type_A, 520.0 ,9.0,2005.0,1.0,   13.0,2010.0,"Jan, Apr., July, Oct."
+979,a,Extended,2270.0,11.0,2005.0,1.0,14.0, 2011.0,"Jan., April, Jul, October"
+983,Type_A,Basic assortment,40.0,3.0,2014.0,1.0, 1.0 ,2014.0,"Jän, apr, 07, October"
+986,type_a,Basic,620.0,10.0,2014.0,1.0,   18.0,2014.0,"02, May, AUG, nov"
+988,Typ A,Basic assortment,30.0,11.0,  2012.0,0.0,,,none
+992,store type a,Basic assortment,2480.0,7.0,1990.0,0.0,,,
+993,Typ D,Typ C,3460.0,10.0,2013.0,1.0,10.0,   2014.0,"Januar, apr, JUL, Oct."
+996,type_c,A,2870.0,7.0,2015.0,1.0,13.0,2010.0 ,"jan, 04, jul, Oct"
+997,Typ D,EXTENDED,,7.0,2010.0,1.0,37.0,2009.0,"Jan, Apr., Jul, OCT"
+1000,typ a,Type_C,2230.0,5.0,2009.0 ,1.0,40.0,2014.0,"Jän, April, jul, OCT"
+1006,StoreType_C,Extended,3890.0,11.0,2006.0,1.0,5.0,2013.0,"Feb, MAY, Aug, 11"
+1008   ,StoreType_A,EXTENDED,10377.0,9.0,2010.0,0.0,,,kein PromoInterval
+   1010   ,store type d,Extended,4610.0,6.0,2010.0,1.0,18.0,2010.0,"Feb, May., Aug., November"
+1011,Type_A,EXTENDED,490.0,9.0,2012.0,1.0,18.0,2011.0,"February, Mai, Aug., Nov."
+1012,type_d,extended,6330.0,6.0,2004.0,1.0,39.0,2010.0,"01, Apr., jul, October"
+1013,store type a,basic,630.0,2.0,2015.0,1.0,31.0,2013.0,"FEB, May., Aug, November"
+1019,StoreType_D,C,2740.0,7.0,2014.0, 1.0 ,13.0,2010.0,"Jän, April, Juli, Oct"
+1021,type_a,a,1080.0,5.0,   2011.0   ,  0.0,,,
+1022,a,c, 1520.0 ,,,0.0,,,nan
+1023,Typ C,Basic,3740.0,2.0,2002.0,1.0,14.0,2011.0,"jan, April, JUL, October"
+1024,C,EXTENDED,1990.0,1.0,2012.0, 0.0,,,
+1026,typ c,A,206671.0,6.0,2011.0,1.0,48.0,2012.0,"mar, Jun, Sept, Dec"
+1027,Type_A,assortment_c,190.0,   6.0   ,2008.0,1.0, 40.0,2011.0   ,"jan, 04, Jul., oct"
+1029,Typ A,A,1590.0,3.0,2006.0  ,0.0,,,nan
+1034,StoreType_A,A,13750.0,4.0  ,2015.0,0.0,,,none
+1037,A,Extended assortment,150.0,,,0.0,,,nan
+1040,StoreType_A,Basic assortment,,2.0,2013.0,1.0,10.0   ,2014.0,"JAN, Apr., jul, October"
+1042,A,a,3440.0,,,1.0,31.0,2013.0,"Feb., MAY, Aug., November"
+1047,type_a,Basic assortment,3750.0,,,1.0,45.0,2009.0,"February, Mai, AUG, November"
+1051,c,a,200.0,7.0,1998.0,1.0,1.0,2012.0,"Jan, Apr, July, oct"
+1052,Type_A,Extended assortment,  5080.0,,,1.0,31.0,2013.0,"feb, may, Aug, November"
+1053,Type_A,A,1710.0,7.0   ,2015.0,0.0,,,no interval
+1057,type_d,extended,3230.0,11.0,2011.0,0.0,,,kein PromoInterval
+1058,A,EXTENDED,180.0,,,1.0,35.0,2010.0,"Mar, jun, Sept, DEC"
+1061,StoreType_D,Type_C,8110.0,,,0.0,,,no interval
+1063,Typ A,C,,,,0.0,,,none
+   1066,type_a,type_a,3350.0,,,0.0,,,kein PromoInterval
+1072,Type_A,extended,5380.0,8.0,2015.0,1.0,5.0, 2010.0,"Feb, May, August, Nov."
+1075,type_a,Type_C,1410.0,10.0,2013.0,0.0,,,nan
+1078,store type d,c,,,,1.0,40.0,2011.0,"Jan, 04, jul, Oct"
+1080,Typ A,a,2410.0,,,1.0,40.0,2014.0,"JAN, APR, Juli, 10"
+1086,store type a,a,180.0, 11.0,2013.0,1.0  ,18.0,2011.0,"Feb., 05, AUG, 11"
+1089,d,A,5220.0,   5.0,2009.0,0.0,,,no interval
+1101,store type d,Typ C,4060.0,9.0,2012.0,0.0,,,kein PromoInterval
+1102,Typ A,Basic,,11.0,   2012.0,1.0,40.0,2014.0,"Januar, Apr, JUL, 10"
+1104,type_d,Typ A,260.0,2.0,2012.0  ,1.0,14.0,2011.0,"January, Apr, JUL, OCT"
+1113,type_a,extended,9260.0,,,0.0,,,
+   1114,typ a,Typ C,870.0,,,,,,none
+494,store type b,assortment_a,1260.0 ,6.0,2011.0,0.0,,,
+104  ,a,basic,390.0,6.0,   2009.0   ,0.0,,,no interval
+991,Type_A,basic,1010.0,,,0.0,,,nan
+924   ,Typ A,assortment_a,6420.0,4.0,2011.0,1.0,1.0,   2012.0,"jan, Apr., July, Oct"
+309,Typ D,Basic assortment,8740.0,,,1.0,37.0, 2009.0 ,"February, MAY, August, NOV"
+185,D,Extended,1860.0,5.0,2015.0   ,0.0 ,,,none
+394,type_d,type_a,10850.0,,,0.0   ,,,no interval
+75,D,extended,22440.0,12.0,2013.0,0.0,,,None
+1082,type_c,a,   440.0,4.0,2002.0,0.0,,,
+754,StoreType_C,extended,,5.0,2008.0,1.0  ,10.0,2014.0,
+405,type_a,assortment_a, 1080.0 ,4.0,2008.0,1.0,14.0,2011.0,"Jan, APR, JUL, 10"
+520,A,Typ C,6900.0,,,1.0,40.0,2012.0,"March, jun, Sept, December"
+554,typ c,c,   1200.0   ,,,0.0,,,None
+173,Type_A,Type_A,  350.0,12.0,2012.0,0.0 ,,,kein PromoInterval
+829,type_c,Typ A,110.0,,,0.0,,,none
+   1029,Typ A,Basic,1590.0,   3.0   ,2006.0,0.0,,,none
